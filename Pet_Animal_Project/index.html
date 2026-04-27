@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PetAdopt</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">🐾 PetAdopt</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Available Pets</a>
+        <a href="#">How to Adopt</a>
+        <a href="#">Success Stories</a>
+        <a href="#">Contact</a>
+      </nav>
+      <button class="donate-btn">Donate</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Find Your New <span>Best Friend!</span></h1>
+        <p>Adopt a pet & give them a forever home</p>
+        <div class="hero-buttons">
+          <button class="primary">View Pets</button>
+          <button class="secondary">How to Adopt</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <div class="feature">
+        <img
+          src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=facearea&w=80&h=80"
+          alt="Search Pets"
+          style="
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            object-fit: cover;
+          "
+        />
+        <h3>🐾 Search Pets</h3>
+        <p>Browse our pets available for adoption</p>
+      </div>
+      <div class="feature">
+        <img
+          src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=facearea&w=80&h=80"
+          alt="Meet & Greet"
+          style="
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            object-fit: cover;
+          "
+        />
+        <h3>💚 Meet & Greet</h3>
+        <p>Visit the shelter & meet your pet</p>
+      </div>
+      <div class="feature">
+        <img
+          src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=facearea&w=80&h=80"
+          alt="Apply & Adopt"
+          style="
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            object-fit: cover;
+          "
+        />
+        <h3>📋 Apply & Adopt</h3>
+        <p>Fill application & take your pet home</p>
+      </div>
+    </section>
+
+    <!-- Pets Section -->
+    <section class="pets">
+      <h2>Featured Pets for Adoption</h2>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="dogs">Dogs</button>
+        <button class="tab-btn" data-tab="cats">Cats</button>
+        <button class="tab-btn" data-tab="rabbits">Rabbits</button>
+        <button class="tab-btn" data-tab="others">Others</button>
+      </div>
+
+      <div class="pet-grid">
+        <div class="card pet-card dogs">
+          <img src="image/dog1.jfif" alt="Buddy the Dog" />
+          <h3>Buddy</h3>
+          <p>2 Years Old • 5 Miles Away</p>
+          <button class="adopt-btn">Adopt Me</button>
+        </div>
+        <div class="card pet-card cats" style="display: none">
+          <img src="image/cat1.jfif" alt="Luna the Cat" />
+          <h3>Luna</h3>
+          <p>1 Year Old • 3 Miles Away</p>
+          <button class="adopt-btn green">Adopt Me</button>
+        </div>
+        <div class="card pet-card dogs">
+          <img src="image/dog2.jfif" alt="Max the Dog" />
+          <h3>Max</h3>
+          <p>3 Years Old • 8 Miles Away</p>
+          <button class="adopt-btn blue">Adopt Me</button>
+        </div>
+        <div class="card pet-card rabbits" style="display: none">
+          <img src="image/rabbit.jfif" alt="Bella the Rabbit" />
+          <h3>Bella</h3>
+          <p>1.5 Years Old • 4 Miles Away</p>
+          <button class="adopt-btn blue">Adopt Me</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <img
+        src="https://images.unsplash.com/photo-1518715308788-3005759c61d3?auto=format&fit=crop&w=900&q=80"
+        alt="Adopt Banner"
+        class="banner-img"
+      />
+      <h2>Open Your Heart & Home to a Pet in Need</h2>
+      <!-- <button>Get Started</button> -->
+      <button class="cta-btn">Get Started</button>
+    </section>
+  </body>
+</html>
